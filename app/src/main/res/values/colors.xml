@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#388E3C</color>
+    <color name="colorPrimaryVariant">#2E7D32</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+
+    <color name="colorSecondary">#0288D1</color>
+    <color name="colorSecondaryVariant">#01579B</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+
+    <color name="android_background">#F5F5F5</color> <color name="android_surface">#FFFFFF</color> <color name="text_primary">#212121</color> <color name="text_secondary">#757575</color> </resources>
