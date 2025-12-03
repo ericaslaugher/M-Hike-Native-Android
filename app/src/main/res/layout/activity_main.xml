@@ -45,7 +45,7 @@
             android:id="@+id/emptyView"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="Không có chuyến đi nào. \nNhấn (+) để thêm."
+            android:text="No Hike available. \press (+) to add."
             android:textSize="18sp"
             android:gravity="center"
             android:visibility="gone"
@@ -64,7 +64,7 @@
         android:layout_height="wrap_content"
         android:layout_gravity="bottom|end"
         android:layout_margin="16dp"
-        android:contentDescription="Thêm chuyến đi mới"
+        android:contentDescription="Add Hike"
         app:srcCompat="@drawable/ic_add" />
 
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -17,7 +17,7 @@
             android:id="@+id/toolbar_add_hike"
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
-            app:title="Thêm chuyến đi mới" />
+            app:title="Add Hike" />
     </com.google.android.material.appbar.AppBarLayout>
 
     <androidx.constraintlayout.widget.ConstraintLayout
@@ -41,7 +41,7 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Thông tin bắt buộc"
+                    android:text="Required Information"
                     android:textAppearance="?attr/textAppearanceCaption"
                     android:textColor="?attr/colorPrimary" />
 
@@ -51,7 +51,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
-                    android:hint="Tên chuyến đi">
+                    android:hint="Name">
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/hike_name_input"
                         android:layout_width="match_parent"
@@ -65,7 +65,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="12dp"
-                    android:hint="Địa điểm">
+                    android:hint="Location">
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/hike_location_input"
                         android:layout_width="match_parent"
@@ -79,7 +79,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="12dp"
-                    android:hint="Ngày đi">
+                    android:hint="Date">
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/hike_date_input"
                         android:layout_width="match_parent"
@@ -91,7 +91,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="16dp"
-                    android:text="Có chỗ đỗ xe?"
+                    android:text="Is there parking?"
                     android:textAppearance="?attr/textAppearanceLabelLarge" />
 
                 <RadioGroup
@@ -103,13 +103,13 @@
                         android:id="@+id/radio_yes"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
-                        android:text="Có" />
+                        android:text="Yes" />
                     <RadioButton
                         android:id="@+id/radio_no"
                         android:layout_width="wrap_content"
                         android:layout_height="wrap_content"
                         android:layout_marginStart="16dp"
-                        android:text="Không" />
+                        android:text="No" />
                 </RadioGroup>
 
                 <com.google.android.material.textfield.TextInputLayout
@@ -118,7 +118,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="12dp"
-                    android:hint="Độ dài (km)">
+                    android:hint="Length (km)">
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/hike_length_input"
                         android:layout_width="match_parent"
@@ -132,7 +132,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="12dp"
-                    android:hint="Mức độ khó">
+                    android:hint="Difficulty level">
                     <AutoCompleteTextView
                         android:id="@+id/hike_difficulty_input"
                         android:layout_width="match_parent"
@@ -144,7 +144,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="24dp"
-                    android:text="Thông tin tùy chọn"
+                    android:text="Optional Information"
                     android:textAppearance="?attr/textAppearanceCaption"
                     android:textColor="?attr/colorSecondary" />
 
@@ -154,7 +154,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="8dp"
-                    android:text="Thêm ảnh bìa"
+                    android:text="Add cover photo"
                     app:icon="@drawable/ic_add" />
 
                 <ImageView
@@ -165,7 +165,7 @@
                     android:scaleType="centerCrop"
                     android:visibility="gone"
                     android:background="#E0E0E0"
-                    android:contentDescription="Ảnh bìa xem trước"
+                    android:contentDescription="Cover preview"
                     tools:visibility="visible" />
 
                 <com.google.android.material.textfield.TextInputLayout
@@ -174,7 +174,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="12dp"
-                    android:hint="Mô tả (Tùy chọn)">
+                    android:hint="Description">
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/hike_description_input"
                         android:layout_width="match_parent"
@@ -190,7 +190,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="12dp"
-                    android:hint="Phương tiện (Tùy chọn)">
+                    android:hint="Transport">
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/hike_transport_input"
                         android:layout_width="match_parent"
@@ -204,7 +204,7 @@
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="12dp"
-                    android:hint="Thời gian dự kiến (Tùy chọn)">
+                    android:hint="Time">
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/hike_est_time_input"
                         android:layout_width="match_parent"

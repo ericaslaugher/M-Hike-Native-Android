@@ -60,7 +60,7 @@ public class AddObservationActivity extends AppCompatActivity {
         hikeId = intent.getIntExtra("HIKE_ID", -1);
 
         if (hikeId == -1) {
-            Toast.makeText(this, "Lỗi: Không nhận được ID chuyến đi", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, "Error: Hike ID not provided", Toast.LENGTH_SHORT).show();
             finish();
             return;
         }
@@ -71,7 +71,7 @@ public class AddObservationActivity extends AppCompatActivity {
         if (getSupportActionBar() != null) {
             getSupportActionBar().setDisplayHomeAsUpEnabled(true);
             getSupportActionBar().setDisplayShowHomeEnabled(true);
-            getSupportActionBar().setTitle("Thêm Quan sát mới");
+            getSupportActionBar().setTitle("Add Observation");
         }
 
 
@@ -184,7 +184,7 @@ public class AddObservationActivity extends AppCompatActivity {
 
     private boolean validateForm() {
         if (editObservation.getText().toString().trim().isEmpty()) {
-            layoutObservation.setError("Thông tin quan sát không được để trống");
+            layoutObservation.setError("Observation cannot be empty");
             return false;
         } else {
             layoutObservation.setError(null);
@@ -212,10 +212,10 @@ public class AddObservationActivity extends AppCompatActivity {
         long id = dbHelper.addObservation(obs);
 
         if (id != -1) {
-            Toast.makeText(this, "Thêm quan sát thành công!", Toast.LENGTH_LONG).show();
+            Toast.makeText(this, "Obs Added Successfully", Toast.LENGTH_LONG).show();
             finish();
         } else {
-            Toast.makeText(this, "Lỗi: Không thể thêm quan sát.", Toast.LENGTH_LONG).show();
+            Toast.makeText(this, "Error: Failed to add observation", Toast.LENGTH_LONG).show();
         }
     }
 

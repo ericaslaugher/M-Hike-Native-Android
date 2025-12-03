@@ -87,7 +87,7 @@ public class DatabaseHelper extends SQLiteOpenHelper {
 
     @Override
     public void onUpgrade(SQLiteDatabase db, int oldVersion, int newVersion) {
-        // Hàm này sẽ chạy vì version 4 != 5
+
         db.execSQL("DROP TABLE IF EXISTS " + TABLE_OBSERVATION);
         db.execSQL("DROP TABLE IF EXISTS " + TABLE_HIKE);
         db.execSQL("DROP TABLE IF EXISTS " + TABLE_USER);

@@ -95,12 +95,12 @@ public class AddHikeActivity extends AppCompatActivity {
 
         hikeIdToEdit = getIntent().getIntExtra("HIKE_ID_TO_EDIT", -1);
         if (hikeIdToEdit != -1) {
-            getSupportActionBar().setTitle("Sửa chuyến đi");
-            btnSave.setText("Cập nhật");
+            getSupportActionBar().setTitle("Edit Hike");
+            btnSave.setText("Update");
             loadHikeData();
         } else {
-            getSupportActionBar().setTitle("Thêm chuyến đi mới");
-            btnSave.setText("Lưu");
+            getSupportActionBar().setTitle("Add Hike");
+            btnSave.setText("Save");
         }
 
         btnSave.setOnClickListener(v -> saveHike());
@@ -166,7 +166,7 @@ public class AddHikeActivity extends AppCompatActivity {
     }
 
     private void setupDifficultyDropdown() {
-        String[] difficultyLevels = new String[]{"Dễ", "Trung bình", "Khó"};
+        String[] difficultyLevels = new String[]{"Easiest", "Medium", "Hard"};
         ArrayAdapter<String> adapter = new ArrayAdapter<>(
                 this,
                 android.R.layout.simple_dropdown_item_1line,
@@ -192,7 +192,7 @@ public class AddHikeActivity extends AppCompatActivity {
     private boolean validateForm() {
 
         boolean isValid = true;
-        String requiredError = "Trường này là bắt buộc";
+        String requiredError = "This field is required";
         if (inputName.getText().toString().trim().isEmpty()) {
             layoutName.setError(requiredError);
             isValid = false;
@@ -212,7 +212,7 @@ public class AddHikeActivity extends AppCompatActivity {
             layoutDate.setError(null);
         }
         if (radioGroupParking.getCheckedRadioButtonId() == -1) {
-            Toast.makeText(this, "Vui lòng chọn bãi đỗ xe", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, "Please select parking availability", Toast.LENGTH_SHORT).show();
             isValid = false;
         }
         if (inputLength.getText().toString().trim().isEmpty()) {
@@ -223,7 +223,7 @@ public class AddHikeActivity extends AppCompatActivity {
                 Double.parseDouble(inputLength.getText().toString());
                 layoutLength.setError(null);
             } catch (NumberFormatException e) {
-                layoutLength.setError("Vui lòng nhập số hợp lệ");
+                layoutLength.setError("Pleaase enter a valid number");
                 isValid = false;
             }
         }
@@ -239,7 +239,7 @@ public class AddHikeActivity extends AppCompatActivity {
 
     private void saveHike() {
         if (!validateForm()) {
-            Toast.makeText(this, "Một số thông tin bắt buộc bị thiếu", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, "Some required information is missing", Toast.LENGTH_SHORT).show();
             return;
         }
 
@@ -262,24 +262,24 @@ public class AddHikeActivity extends AppCompatActivity {
             );
             int rowsAffected = dbHelper.updateHike(updatedHike);
             if (rowsAffected > 0) {
-                Toast.makeText(this, "Đã cập nhật chuyến đi!", Toast.LENGTH_SHORT).show();
+                Toast.makeText(this, "Hike Updated Successfully!", Toast.LENGTH_SHORT).show();
                 finish();
             } else {
-                Toast.makeText(this, "Cập nhật thất bại!", Toast.LENGTH_SHORT).show();
+                Toast.makeText(this, "Hike Update Failed!", Toast.LENGTH_SHORT).show();
             }
 
         } else {
             Hike newHike = new Hike(
                     -1, name, location, date, parkingAvailable, length,
                     difficulty, description, transport, estTime,
-                    currentCoverImagePath // <<< THAM SỐ MỚI
+                    currentCoverImagePath //
             );
             long id = dbHelper.addHike(newHike);
             if (id != -1) {
-                Toast.makeText(this, "Đã thêm chuyến đi mới!", Toast.LENGTH_SHORT).show();
+                Toast.makeText(this, "Hike Added Successfully!", Toast.LENGTH_SHORT).show();
                 finish();
             } else {
-                Toast.makeText(this, "Thêm mới thất bại!", Toast.LENGTH_SHORT).show();
+                Toast.makeText(this, "Hike Add Failed!", Toast.LENGTH_SHORT).show();
             }
         }
     }

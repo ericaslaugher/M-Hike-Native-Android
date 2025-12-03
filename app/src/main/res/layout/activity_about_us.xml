@@ -48,7 +48,7 @@
             android:layout_marginTop="24dp"
             android:gravity="center"
             android:lineSpacingMultiplier="1.2"
-            android:text="M-Hike là ứng dụng quản lý chuyến đi bộ đường dài cá nhân của bạn.\n\nỨng dụng này cho phép bạn ghi lại chi tiết các chuyến đi, bao gồm địa điểm, độ dài, mức độ khó, và lưu lại các quan sát quan trọng (kèm hình ảnh) mà bạn bắt gặp trên đường.\n\nChúc bạn có những chuyến đi vui vẻ!"
+            android:text="M-Hike is your personal hiking trip management app.\n\nThis app allows you to record trip details, including location, length, difficulty level, and save important observations (with pictures) you encounter along the way.\n\nHappy hiking!"
             android:textAppearance="?attr/textAppearanceBody1"
             android:textSize="16sp" />
 
@@ -56,7 +56,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
             android:layout_marginTop="32dp"
-            android:text="Phiên bản 1.0.0"
+            android:text="Version 1.0.0"
             android:textAppearance="?attr/textAppearanceCaption" />
 
     </LinearLayout>

@@ -79,7 +79,7 @@ public class ViewHikeActivity extends AppCompatActivity {
             loadHikeData(currentHikeId);
             loadObservations(currentHikeId);
         } else {
-            Toast.makeText(this, "Lỗi: Không tìm thấy chuyến đi.", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, "Error:Hike Not Found.", Toast.LENGTH_SHORT).show();
             finish();
         }
 
@@ -98,14 +98,14 @@ public class ViewHikeActivity extends AppCompatActivity {
             }
             txtName.setText(hike.getName());
             txtLocation.setText(hike.getLocation());
-            txtDate.setText("Ngày đi: " + hike.getHikeDate());
-            txtParking.setText(hike.isParkingAvailable() ? "Có bãi đỗ xe" : "Không có bãi đỗ xe");
+            txtDate.setText("Date " + hike.getHikeDate());
+            txtParking.setText(hike.isParkingAvailable() ? "Parking available" : "No parking available");
             String lengthString = String.format(Locale.getDefault(), "%.1f km", hike.getLength());
-            txtLength.setText("Độ dài: " + lengthString);
-            txtDifficulty.setText("Độ khó: " + hike.getDifficulty());
+            txtLength.setText("Length: " + lengthString);
+            txtDifficulty.setText("Difficulty: " + hike.getDifficulty());
             txtDescription.setText(hike.getDescription());
-            txtTransport.setText("Phương tiện: " + (hike.getTransport().isEmpty() ? "N/A" : hike.getTransport()));
-            txtEstTime.setText("Thời gian: " + (hike.getEstTime().isEmpty() ? "N/A" : hike.getEstTime()));
+            txtTransport.setText("Transport: " + (hike.getTransport().isEmpty() ? "N/A" : hike.getTransport()));
+            txtEstTime.setText("Time: " + (hike.getEstTime().isEmpty() ? "N/A" : hike.getEstTime()));
             String coverPath = hike.getCoverImagePath();
             if (coverPath != null && !coverPath.isEmpty()) {
                 hikeCoverImage.setVisibility(View.VISIBLE);

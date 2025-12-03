@@ -27,7 +27,7 @@
             app:layout_constraintTop_toTopOf="parent"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toStartOf="@+id/item_obs_time"
-            tools:text="Thấy một con chim Phượng Hoàng Đất"/>
+            tools:text="Saw a Phoenix of Earth"/>
 
 
         <TextView
@@ -54,7 +54,7 @@
             app:layout_constraintTop_toBottomOf="@id/item_obs_name"
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
-            tools:text="Nó đang làm tổ trên cây. Rất hiếm gặp."
+            tools:text="It is nesting in a tree. Very rare."
             tools:visibility="visible"/>
 
 

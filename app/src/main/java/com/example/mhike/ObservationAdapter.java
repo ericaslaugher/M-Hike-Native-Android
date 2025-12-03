@@ -1,4 +1,4 @@
-package com.example.mhike; // (Đảm bảo package name này khớp)
+package com.example.mhike;
 
 import android.content.Context;
 import android.net.Uri;

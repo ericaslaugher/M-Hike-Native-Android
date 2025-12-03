@@ -41,8 +41,8 @@ public class HomeActivity extends AppCompatActivity {
         btnLogout = findViewById(R.id.btn_logout_home);
 
 
-        String username = sharedPreferences.getString(KEY_USERNAME, "Người dùng");
-        textWelcome.setText("Chào mừng, " + username + "!");
+        String username = sharedPreferences.getString(KEY_USERNAME, "User");
+        textWelcome.setText("Welcome, " + username + "!");
 
 
         cardManageHikes.setOnClickListener(v -> {

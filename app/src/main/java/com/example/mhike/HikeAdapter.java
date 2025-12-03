@@ -69,17 +69,17 @@ public class HikeAdapter extends RecyclerView.Adapter<HikeAdapter.HikeViewHolder
 
     private void showDeleteConfirmationDialog(Hike hikeToDelete) {
         new AlertDialog.Builder(context)
-                .setTitle("Xóa chuyến đi?")
-                .setMessage("Bạn có chắc chắn muốn xóa '" + hikeToDelete.getName() + "'? Hành động này không thể hoàn tác.")
-                .setPositiveButton("Xóa", (dialog, which) -> {
+                .setTitle("Delete Hike")
+                .setMessage("Are you sure you want to delete? '" + hikeToDelete.getName() + "'? This action cannot be undone..")
+                .setPositiveButton("Delete", (dialog, which) -> {
                     dbHelper.deleteHike(hikeToDelete.getId());
                     if (context instanceof MainActivity) {
                         ((MainActivity) context).loadHikesFromDatabase();
                     }
 
-                    Toast.makeText(context, "Đã xóa: " + hikeToDelete.getName(), Toast.LENGTH_SHORT).show();
+                    Toast.makeText(context, "Deleted: " + hikeToDelete.getName(), Toast.LENGTH_SHORT).show();
                 })
-                .setNegativeButton("Hủy", null)
+                .setNegativeButton("Cancel", null)
                 .setIcon(android.R.drawable.ic_dialog_alert)
                 .show();
     }

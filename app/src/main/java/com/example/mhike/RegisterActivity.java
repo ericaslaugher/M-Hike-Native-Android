@@ -37,7 +37,7 @@ public class RegisterActivity extends AppCompatActivity {
         inputConfirmPassword = findViewById(R.id.register_confirm_password_input);
         btnRegister = findViewById(R.id.register_button);
 
-        // Gán sự kiện
+
         btnRegister.setOnClickListener(v -> registerUser());
     }
 
@@ -47,21 +47,21 @@ public class RegisterActivity extends AppCompatActivity {
         String confirmPassword = inputConfirmPassword.getText().toString().trim();
         boolean valid = true;
         if (username.isEmpty()) {
-            layoutUsername.setError("Tên đăng nhập không được để trống");
+            layoutUsername.setError("Username cannot be empty");
             valid = false;
         } else {
             layoutUsername.setError(null);
         }
 
         if (password.isEmpty()) {
-            layoutPassword.setError("Mật khẩu không được để trống");
+            layoutPassword.setError("Password cannot be empty");
             valid = false;
         } else {
             layoutPassword.setError(null);
         }
 
         if (!password.equals(confirmPassword)) {
-            layoutConfirmPassword.setError("Mật khẩu xác nhận không khớp");
+            layoutConfirmPassword.setError("Passwords do not match");
             valid = false;
         } else {
             layoutConfirmPassword.setError(null);
@@ -75,10 +75,10 @@ public class RegisterActivity extends AppCompatActivity {
 
         if (result == -1) {
 
-            layoutUsername.setError("Tên đăng nhập đã tồn tại");
-            Toast.makeText(this, "Đăng ký thất bại. Vui lòng thử tên khác.", Toast.LENGTH_SHORT).show();
+            layoutUsername.setError("Username already exists");
+            Toast.makeText(this, "Registration failed please try another username.", Toast.LENGTH_SHORT).show();
         } else {
-            Toast.makeText(this, "Đăng ký thành công!", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, "Registration successful!", Toast.LENGTH_SHORT).show();
             finish();
         }
     }

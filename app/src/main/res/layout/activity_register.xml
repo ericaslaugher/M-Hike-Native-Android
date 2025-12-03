@@ -17,7 +17,7 @@
             android:id="@+id/toolbar_register"
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
-            app:title="Tạo tài khoản mới" />
+            app:title="Create a new account" />
     </com.google.android.material.appbar.AppBarLayout>
 
     <ScrollView
@@ -36,7 +36,7 @@
                 style="@style/Widget.MaterialComponents.TextInputLayout.OutlinedBox"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:hint="Tên đăng nhập"
+                android:hint="Username"
                 app:counterEnabled="true"
                 app:counterMaxLength="20">
                 <com.google.android.material.textfield.TextInputEditText
@@ -54,7 +54,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
-                android:hint="Mật khẩu"
+                android:hint="Password"
                 app:passwordToggleEnabled="true">
                 <com.google.android.material.textfield.TextInputEditText
                     android:id="@+id/register_password_input"
@@ -70,7 +70,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
-                android:hint="Xác nhận mật khẩu"
+                android:hint="Confirm password"
                 app:passwordToggleEnabled="true">
                 <com.google.android.material.textfield.TextInputEditText
                     android:id="@+id/register_confirm_password_input"
@@ -86,7 +86,7 @@
                 android:layout_height="wrap_content"
                 android:layout_marginTop="24dp"
                 android:paddingVertical="12dp"
-                android:text="Đăng ký" />
+                android:text="Register" />
         </LinearLayout>
     </ScrollView>
 

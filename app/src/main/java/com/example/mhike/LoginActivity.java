@@ -63,14 +63,14 @@ public class LoginActivity extends AppCompatActivity {
             editor.putString(KEY_USERNAME, username);
             editor.apply();
 
-            Toast.makeText(this, "Đăng nhập thành công!", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, "Login Successful", Toast.LENGTH_SHORT).show();
 
-            // === SỬA: Chuyển sang HomeActivity ===
+
             startActivity(new Intent(LoginActivity.this, HomeActivity.class));
             finish();
 
         } else {
-            Toast.makeText(this, "Tên đăng nhập hoặc Mật khẩu không đúng", Toast.LENGTH_SHORT).show();
+            Toast.makeText(this, "Username or password is incorrect", Toast.LENGTH_SHORT).show();
         }
     }
 }

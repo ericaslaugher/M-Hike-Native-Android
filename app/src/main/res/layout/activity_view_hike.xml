@@ -17,7 +17,7 @@
             android:id="@+id/toolbar_view_hike"
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
-            app:title="Chi tiết chuyến đi" />
+            app:title="Hike Detail" />
     </com.google.android.material.appbar.AppBarLayout>
 
     <androidx.constraintlayout.widget.ConstraintLayout
@@ -33,7 +33,7 @@
             android:visibility="gone"
             tools:src="@tools:sample/backgrounds/scenic"
             tools:visibility="visible"
-            android:contentDescription="Ảnh bìa chuyến đi"
+            android:contentDescription="Hike Image"
             app:layout_constraintTop_toTopOf="parent" />
 
         <ScrollView
@@ -55,7 +55,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:textAppearance="@style/TextAppearance.MaterialComponents.Headline5"
-                    tools:text="Leo núi Bà Đen" />
+                    tools:text="Ba Den Mountain" />
 
                 <TextView
                     android:id="@+id/txt_view_location"
@@ -64,7 +64,7 @@
                     android:layout_marginTop="4dp"
                     android:textAppearance="@style/TextAppearance.MaterialComponents.Body1"
                     android:textColor="?attr/colorSecondary"
-                    tools:text="Tây Ninh, Việt Nam" />
+                    tools:text="Tay Ninh, Viet Nam" />
 
                 <TextView
                     android:id="@+id/txt_view_date"
@@ -75,7 +75,7 @@
                     android:gravity="center_vertical"
                     android:textAppearance="@style/TextAppearance.MaterialComponents.Body2"
                     app:drawableStartCompat="@drawable/ic_baseline_calendar_today_24"
-                    tools:text="Ngày đi: 25/12/2025" />
+                    tools:text="Date: 25/12/2025" />
 
                 <TextView
                     android:id="@+id/txt_view_length"
@@ -86,7 +86,7 @@
                     android:gravity="center_vertical"
                     android:textAppearance="@style/TextAppearance.MaterialComponents.Body2"
                     app:drawableStartCompat="@drawable/ic_baseline_map_24"
-                    tools:text="Độ dài: 10.5 km" />
+                    tools:text="Length: 10.5 km" />
 
                 <TextView
                     android:id="@+id/txt_view_difficulty"
@@ -97,7 +97,7 @@
                     android:gravity="center_vertical"
                     android:textAppearance="@style/TextAppearance.MaterialComponents.Body2"
                     app:drawableStartCompat="@drawable/ic_baseline_trending_up_24"
-                    tools:text="Độ khó: Trung bình" />
+                    tools:text="Difficulty: Medium" />
 
                 <TextView
                     android:id="@+id/txt_view_parking"
@@ -108,7 +108,7 @@
                     android:gravity="center_vertical"
                     android:textAppearance="@style/TextAppearance.MaterialComponents.Body2"
                     app:drawableStartCompat="@drawable/ic_baseline_local_parking_24"
-                    tools:text="Có bãi đỗ xe" />
+                    tools:text="Parking available" />
 
                 <TextView
                     android:id="@+id/txt_view_transport"
@@ -119,7 +119,7 @@
                     android:gravity="center_vertical"
                     android:textAppearance="@style/TextAppearance.MaterialComponents.Body2"
                     app:drawableStartCompat="@drawable/ic_baseline_directions_car_24"
-                    tools:text="Phương tiện: Xe máy" />
+                    tools:text="Transport: Motorcycle" />
 
                 <TextView
                     android:id="@+id/txt_view_est_time"
@@ -130,7 +130,7 @@
                     android:gravity="center_vertical"
                     android:textAppearance="@style/TextAppearance.MaterialComponents.Body2"
                     app:drawableStartCompat="@drawable/ic_baseline_access_time_24"
-                    tools:text="Thời gian: 4 giờ" />
+                    tools:text="Time: 4 giờ" />
 
                 <TextView
                     android:id="@+id/txt_view_description"
@@ -138,14 +138,14 @@
                     android:layout_height="wrap_content"
                     android:layout_marginTop="16dp"
                     android:textAppearance="@style/TextAppearance.MaterialComponents.Body2"
-                    tools:text="Mô tả chi tiết..." />
+                    tools:text="Detailed description..." />
 
                 <TextView
                     android:id="@+id/txt_observation_title"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="24dp"
-                    android:text="Các quan sát"
+                    android:text="Observations"
                     android:textAppearance="@style/TextAppearance.MaterialComponents.Headline6" />
 
                 <androidx.recyclerview.widget.RecyclerView
@@ -166,7 +166,7 @@
             android:src="@drawable/ic_baseline_add_24"
             app:layout_constraintBottom_toBottomOf="parent"
             app:layout_constraintEnd_toEndOf="parent"
-            android:contentDescription="Thêm quan sát" />
+            android:contentDescription="Add Observations" />
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 

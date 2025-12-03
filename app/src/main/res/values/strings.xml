@@ -1,36 +1,32 @@
 <resources>
 
-
     <string name="app_name">MHike</string>
 
+    <string name="title_activity_add_hike">Add New Hike</string>
 
-    <string name="title_activity_add_hike">Thêm chuyến đi mới</string>
+    <string name="hint_hike_name">Hike name (e.g., "Blue Mountain Trail")</string>
+    <string name="hint_location">Location (e.g., "National Park")</string>
+    <string name="label_hike_date">Date of hike</string>
+    <string name="button_pick_date">Select Date</string>
+    <string name="label_parking">Parking available?</string>
+    <string name="radio_yes">Yes</string>
+    <string name="radio_no">No</string>
+    <string name="hint_length">Length (e.g., "10 km")</string>
+    <string name="label_difficulty">Difficulty level</string>
+    <string name="hint_description">Description (Optional)</string>
+    <string name="hint_transport">Transport (e.g., "Bus", "Car")</string>
+    <string name="hint_est_time">Estimated time (e.g., "4 hours")</string>
+    <string name="button_save">Save Hike</string>
 
+    <string name="error_required">This field is required</string>
+    <string name="hike_added_success">Hike added successfully!</string>
 
-
-    <string name="hint_hike_name">Tên chuyến đi (ví dụ: "Leo núi Bà Đen")</string>
-    <string name="hint_location">Địa điểm (ví dụ: "Tây Ninh")</string>
-    <string name="label_hike_date">Ngày đi</string>
-    <string name="button_pick_date">Chọn ngày</string>
-    <string name="label_parking">Có chỗ đỗ xe?</string>
-    <string name="radio_yes">Có</string>
-    <string name="radio_no">Không</string>
-    <string name="hint_length">Chiều dài (ví dụ: "10 km")</string>
-    <string name="label_difficulty">Mức độ khó</string>
-    <string name="hint_description">Mô tả (Tùy chọn)</string>
-    <string name="hint_transport">Phương tiện (ví dụ: "Xe máy")</string>
-    <string name="hint_est_time">Thời gian dự kiến (ví dụ: "4 giờ")</string>
-    <string name="button_save">Lưu chuyến đi</string>
-
-    <string name="error_required">Trường này là bắt buộc</string>
-    <string name="hike_added_success">Đã thêm chuyến đi thành công!</string>
-
-    <string name="title_activity_add_observation">Thêm quan sát mới</string>
-    <string name="hint_observation">Quan sát (ví dụ: "Thấy chim đại bàng")</string>
-    <string name="label_time_of_observation">Thời gian quan sát</string>
-    <string name="button_pick_time">Chọn giờ</string>
-    <string name="hint_comments">Bình luận (Tùy chọn)</string>
-    <string name="button_save_observation">Lưu quan sát</string>
-    <string name="observation_added_success">Đã thêm quan sát thành công!</string>
+    <string name="title_activity_add_observation">Add New Observation</string>
+    <string name="hint_observation">Observation (e.g., "Spotted an Eagle")</string>
+    <string name="label_time_of_observation">Time of observation</string>
+    <string name="button_pick_time">Select Time</string>
+    <string name="hint_comments">Comments (Optional)</string>
+    <string name="button_save_observation">Save Observation</string>
+    <string name="observation_added_success">Observation added successfully!</string>
 
 </resources>

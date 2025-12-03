@@ -2,8 +2,8 @@
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
     <item
         android:id="@+id/menu_edit_hike"
-        android:title="Sửa chuyến đi" />
+        android:title="Edit Hike" />
     <item
         android:id="@+id/menu_delete_hike"
-        android:title="Xóa chuyến đi" />
+        android:title="Delete Hike" />
 </menu>

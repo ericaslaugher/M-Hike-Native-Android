@@ -41,7 +41,7 @@ public class MainActivity extends AppCompatActivity {
 
 
         if (getSupportActionBar() != null) {
-            getSupportActionBar().setTitle("Quản lý Chuyến đi");
+            getSupportActionBar().setTitle("Hike Management");
             getSupportActionBar().setDisplayHomeAsUpEnabled(true);
             getSupportActionBar().setDisplayShowHomeEnabled(true);
         }
@@ -77,7 +77,7 @@ public class MainActivity extends AppCompatActivity {
         if (hikeList.isEmpty()) {
             hikeRecyclerView.setVisibility(View.GONE);
             emptyView.setVisibility(View.VISIBLE);
-            emptyView.setText("Không có chuyến đi nào. \nNhấn (+) để thêm.");
+            emptyView.setText(" No Hike available. \npress (+) to add..");
         } else {
             hikeRecyclerView.setVisibility(View.VISIBLE);
             emptyView.setVisibility(View.GONE);
@@ -96,7 +96,7 @@ public class MainActivity extends AppCompatActivity {
 
         MenuItem searchItem = menu.findItem(R.id.action_search);
         SearchView searchView = (SearchView) searchItem.getActionView();
-        searchView.setQueryHint("Tìm theo tên chuyến đi...");
+        searchView.setQueryHint("Find hikes...");
 
         searchView.setOnQueryTextListener(new SearchView.OnQueryTextListener() {
             @Override
@@ -142,7 +142,7 @@ public class MainActivity extends AppCompatActivity {
         if (filteredList.isEmpty()) {
             hikeRecyclerView.setVisibility(View.GONE);
             emptyView.setVisibility(View.VISIBLE);
-            emptyView.setText("Không tìm thấy kết quả nào");
+            emptyView.setText("No matching hikes found.");
         } else {
             hikeRecyclerView.setVisibility(View.VISIBLE);
             emptyView.setVisibility(View.GONE);
@@ -151,14 +151,14 @@ public class MainActivity extends AppCompatActivity {
 
     private void showDeleteAllConfirmationDialog() {
         new AlertDialog.Builder(this)
-                .setTitle("Xóa tất cả chuyến đi?")
-                .setMessage("Bạn có chắc chắn muốn xóa toàn bộ dữ liệu?")
-                .setPositiveButton("Xóa", (dialog, which) -> {
+                .setTitle("Delete All Hikes")
+                .setMessage("Are you sure you want to delete all hikes? This action cannot be undone.")
+                .setPositiveButton("Delete", (dialog, which) -> {
                     dbHelper.deleteAllHikes();
-                    Toast.makeText(MainActivity.this, "Đã xóa tất cả", Toast.LENGTH_SHORT).show();
+                    Toast.makeText(MainActivity.this, "Deleted all ", Toast.LENGTH_SHORT).show();
                     loadHikesFromDatabase();
                 })
-                .setNegativeButton("Hủy", null)
+                .setNegativeButton("Cancel", null)
                 .setIcon(android.R.drawable.ic_dialog_alert)
                 .show();
     }
